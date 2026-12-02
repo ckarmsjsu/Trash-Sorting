@@ -6,7 +6,7 @@ Group 8: Climate Action - Trash Sorting
 Everyday consumers often struggle to determine how to properly dispose of waste. People may not know whether an item belongs in recycling, compost, or landfill. This confusion can lead to recyclable materials being thrown in landfill or the contamination in landfill or recycling, resulting in a negative impact on our environment.
 
 ### AI Capability
-The app uses computer vision and image recognition to identify waste items from photos taken by users. Based on the identified item, the app recommends whether it should be recycled, composted, or thrown away. This capability fits the problem because it allows users to quickly identify unfamiliar items without having to search for disposal instructions manually.
+The prototype uses gemini-3.5-flash-lite to identify waste items from photos uploaded by users. Based on the identified item, the app recommends whether it should be recycled, composted, or thrown away. This capability fits the problem because it allows users to quickly identify unfamiliar items without having to search for disposal instructions manually.
 
 ### Workflow
 Our prototype prompts you to upload an image of your trash, which can be any amount of items.
