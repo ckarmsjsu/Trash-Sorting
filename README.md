@@ -1,5 +1,12 @@
 # Trash-Sorting
-BUS4 110A Project 3 - AI for Social Good Group 8: Trash Sorting
+BUS4 110A Project 3 - AI for Social Good 
+Group 8: Climate Action - Trash Sorting
+
+### Problem
+Everyday consumers often struggle to determine how to properly dispose of waste. People may not know whether an item belongs in recycling, compost, or landfill. This confusion can lead to recyclable materials being thrown in landfill or the contamination in landfill or recycling, resulting in a negative impact on our environment.
+
+### AI Capability
+The app uses computer vision and image recognition to identify waste items from photos taken by users. Based on the identified item, the app recommends whether it should be recycled, composted, or thrown away. This capability fits the problem because it allows users to quickly identify unfamiliar items without having to search for disposal instructions manually.
 
 ### Workflow
 Our prototype prompts you to upload an image of your trash, which can be any amount of items.
@@ -177,3 +184,6 @@ Assessment:
 Test cases 1 and 4 raised some important flags, including the fact that some bioplastic/PLA markings may be mistakenly sorted and that dark/blurry photos may result in misclassifications of items. These issues were easily resolved by instructing the AI to classify unverified bioplastics as landfill or human review, and by adding a prompt instruction to notify the user to upload a more clear photo if the image is not clear. 
 
 We found the rest of the test cases to be somewhat extreme as the consequences of most of them would be very insignificant and some of the issues would already be accounted for in the AI instruction. For example, in test 2 multiple items should already be automatically broken down into distinct items with specific instructions for each one. If the AI is ever unsure of the classification of something or deems something hazardous, it will automatically flag for human review, which takes care of test cases 6 and 3. Finally, we determined that test case 5 did not require any improvement as this type of behavior from a user is unlikely and does not require any changes. Our prototype is designed as simply a tool to help identify trash items, and it is not sorting the trash itself.
+
+### Oversight and Trade Off
+Human oversight occurs when users review the app's disposal recommendations before throwing an item away. The positive tradeoff of using AI is that it makes waste identification faster and more convenient than manually researching how to dispose of each item. Users can simply take a photo and receive an instant recommendation instead of spending time looking up disposal instructions. Although AI may occasionally misidentify an item, it provides a quick and accessible starting point for making better disposal decisions.
